@@ -33,13 +33,13 @@ Pre-built versions for both **Android** and **PC** are available on the reposito
 
 ### 📱 Android App (APK)
 
-1. Go to the **[Releases](https://github.com/your-username/study-clock/releases)** section of this repository.
+1. Go to the **[Releases](https://github.com/your-username/study-clockreleases)** section of this repository.
 2. Download the latest `Study-Clock.apk` file onto your Android device.
 3. Open the downloaded file and allow installation from unknown sources if prompted.
 
 ### 💻 PC / Desktop Port (Standalone HTML)
 
-1. Go to the **[Releases](https://github.com/your-username/study-clock/releases)** section and download the `Study Clock.html` file (or clone this repository).
+1. Go to the **[Releases](https://github.com/your-username/study-clockreleases)** section and download the `Study Clock.html` file (or clone this repository).
 2. Double-click `Study Clock.html` to launch it directly in any modern web browser (Chrome, Edge, Firefox, Safari)—no internet connection, server, or installation required.
 3. *(Optional)* In Chrome or Edge, click the **Install** icon in the address bar to run it as a standalone desktop app.
 
